@@ -1,192 +1,96 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=160&section=header&text=Trivikram%20Kalagi&fontSize=42&fontColor=ffffff&fontAlignY=55&animation=fadeIn&desc=AI%20Generalist%20%7C%20Logic%20Enthusiast%20%7C%20Agentic%20Automation&descSize=15&descAlignY=78&descColor=a9b1d6" width="100%"/>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=70A5FD&center=true&vCenter=true&width=620&lines=Building+with+LLMs.+Shipping+in+48hrs.+Winning+hackathons.;Open+Source+%E2%86%92+GirlScript+Summer+of+Code+'26;C%2B%2B+daily+streaks+%7C+Algorithms+%7C+DSA;Contemporary+%26+Classical+Vocalist+%F0%9F%8E%B5)](https://git.io/typing-svg)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=trivikramkalagi91-commits&style=for-the-badge&color=70a5fd&labelColor=1a1b27&label=PROFILE+VIEWS" alt="Profile Views"/>
-&nbsp;
-<img src="https://img.shields.io/github/followers/trivikramkalagi91-commits?style=for-the-badge&color=bf91f3&labelColor=1a1b27&label=FOLLOWERS&logo=github&logoColor=white" alt="Followers"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Open%20Source-GSSoC%20'26-ff9e64?style=for-the-badge&labelColor=1a1b27&logo=git&logoColor=white" alt="GSSoC"/>
-
-</div>
-
----
-
-## 🧬 About Me
-
-```javascript
-const trivikram = {
-
-  name        : "Trivikram Kalagi",
-  pronouns    : "he/him",
-
-  education   : {
-    degree    : "B.Tech — Computer Science & Information Technology",
-    university: "REVA University, Bengaluru",
-    club      : "Media & Design Coordinator @ AiFi Club",
-  },
-
-  tracks      : {
-    aiGeneralist   : "Leveraging LLMs for rapid prototyping & hackathon MVPs",
-    openSource     : "GirlScript Summer of Code '26 — solving production repo issues",
-    logicEnthusiast: "Daily C++ algorithm tracking | DSA grind on LeetCode → Trivikram17",
-  },
-
-  currentlyBuilding: [
-    "Civic Pulse Dashboard  → Next.js 15 + Supabase + Gemini 2.0 Flash + PostGIS",
-    "MediExpiry-AI          → Gemini 1.5 Flash + React (Google Solution Challenge '26)",
-    "Learning n8n & Make    → Agentic workflow automation for hackathon sprints",
-  ],
-
-  techStack   : {
-    coreLanguages : ["C++", "C", "Python"],
-    interfaces    : ["Next.js", "React", "Tailwind CSS", "Figma"],
-    dataAndCloud  : ["Supabase", "PostgreSQL"],
-    devTools      : ["Git", "GitHub", "VS Code"],
-    automation    : ["n8n", "Make (Integromat)"],
-  },
-
-  // 🎵 Beyond the terminal
-  creativeEdge: {
-    editor    : "Short-form Video Editor (CapCut)",
-    vocalist  : ["Contemporary", "Classical"],
-    mantra    : "Ship fast. Sing loud. Solve hard problems.",
-  },
-
-  contact     : {
-    email     : "trivikramkalagi91@gmail.com",
-    linkedin  : "https://linkedin.com/in/trivikram-kalagi-571289371",
-    leetcode  : "https://leetcode.com/u/Trivikram17",
-  },
-
-};
-```
-
----
-
-## ⚡ Tech Stack Arsenal
-
-<div align="center">
-
-### 〈/〉 Core Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="50" alt="C++" title="C++"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=c&theme=dark" height="50" alt="C" title="C"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="50" alt="Python" title="Python"/>
-</p>
-
-### 🎨 Automation, Interfaces & Design
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="50" alt="Next.js" title="Next.js"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="50" alt="React" title="React"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="50" alt="Tailwind CSS" title="Tailwind CSS"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=figma&theme=dark" height="50" alt="Figma" title="Figma"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" height="50" alt="Supabase" title="Supabase"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="50" alt="PostgreSQL" title="PostgreSQL"/>
-</p>
-
-### 🛠️ Dev Tools & Ecosystem
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" height="50" alt="Git" title="Git"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" height="50" alt="GitHub" title="GitHub"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="50" alt="VS Code" title="VS Code"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="50" alt="Vite" title="Vite"/>
-</p>
-
-</div>
-
----
-
-## 🏆 Proven Track Record
-
-<div align="center">
-
-| 🚀 Initiative | 🔧 Tech Architecture | 🎯 Achievement |
-|:---|:---|:---|
-| **GirlScript Summer of Code '26** | Open Source · Bug Fixes · PR Reviews · Multi-repo | Active contributor solving production issues across community codebases |
-| **Kisan Platform** | MERN Stack · Claude API · Antigravity · REST APIs | 🥉 **Top 3 Innovation Award** — Katha Hackathon · AI-powered farmer advisory platform |
-| **MediExpiry-AI** | React · Gemini 1.5 Flash · Camera OCR · PWA | Built for **Google Solution Challenge '26** · Real-time expired medicine detection via scan |
-| **Civic Pulse Dashboard** | Next.js 15 · Supabase · Gemini 2.0 Flash · PostGIS | Voter companion app with AI civic Q&A and spatial polling booth search |
-| **Google Nexus Arena** | React · Vite · Framer Motion · Google Antigravity | Smart stadium digital twin with live event orchestration & immersive fan UX |
-
-</div>
-
----
-
-## 📊 Live Platform Analytics
-
-<div align="center">
-
-### ⚔️ LeetCode — Trivikram17
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Trivikram17?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Trivikram17)
-
-<br/>
-
-### 📈 GitHub Analytics
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=trivikramkalagi91-commits&theme=tokyonight&hide_border=true&background=1a1b27&stroke=70a5fd&ring=bf91f3&fire=ff9e64&currStreakNum=c0caf5&sideNums=c0caf5&currStreakLabel=70a5fd&sideLabels=a9b1d6&dates=565f89" alt="GitHub Streak" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trivikramkalagi91-commits&theme=tokyonight&hide_border=true&layout=compact&bg_color=1a1b27&title_color=70a5fd&text_color=c0caf5&langs_count=6&card_width=350&cache_seconds=1800" alt="Top Languages" width="49%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=trivikramkalagi91-commits&theme=tokyonight&hide_border=true&show_icons=true&bg_color=1a1b27&title_color=70a5fd&icon_color=bf91f3&text_color=c0caf5&ring_color=bf91f3&count_private=true&include_all_commits=true&rank_icon=github&cache_seconds=1800" alt="GitHub Stats" width="62%"/>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trivikramkalagi91-commits/trivikramkalagi91-commits/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trivikramkalagi91-commits/trivikramkalagi91-commits/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/trivikramkalagi91-commits/trivikramkalagi91-commits/output/github-contribution-grid-snake-dark.svg" width="98%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Trivikram Kalagi — AI/GenAI builder and CSIT undergrad at REVA University">
 </picture>
 
-</div>
+<br>
 
----
+Second-year B.Tech CSIT student at **REVA University, Bengaluru** (`SGPA 9.74`), seeking a **Machine Learning / GenAI Engineering internship for 2027**. I like building practical AI systems, shipping under tight hackathon clocks, and contributing clean fixes upstream.
 
-## 🌐 Let's Connect
+<br>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.svg">
+  <img src="assets/record-light.svg" width="100%" alt="Record: 2nd Place Sarvam Hackathon, 3rd Place YC Fall 2026 x Moss, Top 250 GSSoC '26, 4x Hackathon Podium, 9.74 SGPA, LeetCode 50-Day Badge">
+</picture>
 
-<a href="https://linkedin.com/in/trivikram-kalagi-571289371" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Trivikram%20Kalagi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:trivikramkalagi91@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-trivikramkalagi91%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Gmail"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://leetcode.com/u/Trivikram17" target="_blank">
-  <img src="https://img.shields.io/badge/LeetCode-Trivikram17-ffa116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1b27" alt="LeetCode"/>
-</a>
+<br><br>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
+  <img src="assets/signal-light.svg" width="100%" alt="Signal: GitHub contributions over the last 12 months">
+</picture>
 
-<br/>
+## Current Focus
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf91f3,50:70a5fd,100:1a1b27&height=110&section=footer&animation=fadeIn" width="100%"/>
+- Machine Learning & GenAI engineering (LLM tooling, guardrails, RAG, MCP servers)
+- Fast, reliable agentic workflows and automation (`n8n`, TypeScript, Python)
+- Daily problem solving in C++ and SQL (`LeetCode`: [Trivikram17](https://leetcode.com/u/Trivikram17))
+- Open-source engineering across security, ML, and developer tooling
 
-<div align="center">
-  <sub>✦ Built with obsession, shipped with precision, powered by caffeine & ragas ✦</sub>
-</div>
+## Tech Stack
+
+| Languages | AI / Data | Web / Systems | Tools |
+|---|---|---|---|
+| Python • C++ • C • SQL • TypeScript • JavaScript | NumPy • Pandas • Gemini • RAG • MCP • FalkorDB | Next.js • React • FastAPI • WebAssembly • PostgreSQL • DynamoDB | Git • GitHub • n8n • Manifest V3 • VS Code • Figma |
+
+## Featured Projects
+
+| Project | Details |
+|---|---|
+| **Ripple** <br> <sub>2nd place · Sarvam Hackathon</sub> | MCP server that maps a codebase's file imports into a FalkorDB graph for AI coding agents — surfaces blast radius and suggests a safe edit order before code changes ship. <br> ![TypeScript](https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=58a6ff) ![MCP](https://img.shields.io/badge/MCP-1f2328?style=flat-square) ![FalkorDB](https://img.shields.io/badge/FalkorDB-1f2328?style=flat-square) ![ts-morph](https://img.shields.io/badge/ts--morph-1f2328?style=flat-square) <br> [Repository](https://github.com/trivikramkalagi91-commits/Ripple) · [Live demo](https://ripple.embarko.app) |
+| **Litigo** <br> <sub>3rd place · YC Fall 2026 × Moss</sub> | Chrome Extension (Manifest V3) and Next.js portal that enforces custom rules on AI chatbot prompts and responses locally via 128-d cosine similarity in WebAssembly (`moss.wasm`). <br> ![JavaScript](https://img.shields.io/badge/JavaScript-1f2328?style=flat-square&logo=javascript&logoColor=58a6ff) ![WebAssembly](https://img.shields.io/badge/WebAssembly-1f2328?style=flat-square&logo=webassembly&logoColor=58a6ff) ![Next.js](https://img.shields.io/badge/Next.js-1f2328?style=flat-square&logo=nextdotjs&logoColor=white) ![Manifest V3](https://img.shields.io/badge/Manifest%20V3-1f2328?style=flat-square) <br> [Repository](https://github.com/trivikramkalagi91-commits/Litigo) · [Live demo](https://litigo-ai.vercel.app) |
+| **CheckMate** <br> <sub>Yugaantar DevForge Hackathon</sub> | Post-quantum zero-trust access guard (`ML-KEM-768` + `HMAC-SHA-256`) with sub-millisecond identity revocation for compromised sessions. <br> ![Python](https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=58a6ff) ![JavaScript](https://img.shields.io/badge/JavaScript-1f2328?style=flat-square&logo=javascript&logoColor=58a6ff) ![ML-KEM-768](https://img.shields.io/badge/ML--KEM--768-1f2328?style=flat-square) ![DynamoDB](https://img.shields.io/badge/DynamoDB-1f2328?style=flat-square) <br> [Repository](https://github.com/trivikramkalagi91-commits/CheckMate) · [Live demo](https://checkmateee.vercel.app) |
+| **SIDDHI 2.0** <br> <sub>Karnataka State Police Datathon '26</sub> | AI crime analytics platform converting English & Kannada natural-language queries into evidence-backed RAG answers, criminal association graphs, and DBSCAN hotspot maps. <br> ![Python](https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=58a6ff) ![FastAPI](https://img.shields.io/badge/FastAPI-1f2328?style=flat-square&logo=fastapi&logoColor=58a6ff) ![Gemini](https://img.shields.io/badge/Gemini-1f2328?style=flat-square&logo=googlegemini&logoColor=58a6ff) ![NetworkX](https://img.shields.io/badge/NetworkX-1f2328?style=flat-square) <br> [Repository](https://github.com/trivikramkalagi91-commits/SIDDHI) |
+| **Tathya** <br> <sub>Scrape-Verse · Bright Data</sub> | Self-healing market intelligence scraper that detects DOM breakage, scores extraction health, and proposes verified CSS selector repairs automatically. <br> ![Python](https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=58a6ff) ![Bright Data](https://img.shields.io/badge/Bright%20Data-1f2328?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-1f2328?style=flat-square&logo=fastapi&logoColor=58a6ff) <br> [Repository](https://github.com/trivikramkalagi91-commits/TATHYA) · [Live demo](https://tathya-tvk3.vercel.app) |
+| **Kisan Platform** <br> <sub>Top 3 Innovation · Katha Hackathon</sub> | AI-powered farmer advisory platform built on the MERN stack with automated guidance workflows. <br> ![JavaScript](https://img.shields.io/badge/JavaScript-1f2328?style=flat-square&logo=javascript&logoColor=58a6ff) ![MERN](https://img.shields.io/badge/MERN-1f2328?style=flat-square) <br> [Repository](https://github.com/trivikramkalagi91-commits/Kisan_Platform) · [Live demo](https://kisan-platform-nu.vercel.app) |
+
+<sub>Also shipped: [MediExpiry AI](https://github.com/trivikramkalagi91-commits/MediExpiry) ([live](https://medi-expiry.vercel.app)) · [Personal Portfolio](https://github.com/trivikramkalagi91-commits/My_Portfolio) ([live](https://my-portfolio-tvk3.vercel.app))</sub>
+
+## Open Source
+
+**SecDev** &nbsp;<sub>8 merged PRs · security & infrastructure</sub><br>
+[#159](https://github.com/deekshithgowda85/SecDev/pull/159) dead session cleanup &nbsp;·&nbsp; [#138](https://github.com/deekshithgowda85/SecDev/pull/138) build & lint fixes &nbsp;·&nbsp; [#126](https://github.com/deekshithgowda85/SecDev/pull/126) consolidate HTTP client &nbsp;·&nbsp; [#92](https://github.com/deekshithgowda85/SecDev/pull/92) E2B sandbox sizing &nbsp;·&nbsp; [#85](https://github.com/deekshithgowda85/SecDev/pull/85) Inngest CI workflow &nbsp;·&nbsp; [#79](https://github.com/deekshithgowda85/SecDev/pull/79) AES-256-GCM helpers & tests &nbsp;·&nbsp; [#55](https://github.com/deekshithgowda85/SecDev/pull/55) · [#33](https://github.com/deekshithgowda85/SecDev/pull/33)
+
+**SecuScan** &nbsp;<sub>4 merged PRs · security scanner</sub><br>
+[#1652](https://github.com/utksh1/SecuScan/pull/1652) decompose plugin loader &nbsp;·&nbsp; [#1239](https://github.com/utksh1/SecuScan/pull/1239) refactor TaskExecutor &nbsp;·&nbsp; [#950](https://github.com/utksh1/SecuScan/pull/950) patch GHSA-gv7w-rqvm-qjhr &nbsp;·&nbsp; [#922](https://github.com/utksh1/SecuScan/pull/922) UI overlap fix
+
+**Reframe** &nbsp;<sub>4 merged PRs · open-source video editor</sub><br>
+[#1072](https://github.com/reframe-oss/reframe/pull/1072) timeline timestamp key fix &nbsp;·&nbsp; [#931](https://github.com/reframe-oss/reframe/pull/931) Web Share API &nbsp;·&nbsp; [#815](https://github.com/reframe-oss/reframe/pull/815) theme-aware SVG logo &nbsp;·&nbsp; [#511](https://github.com/reframe-oss/reframe/pull/511) light-mode contrast
+
+**story-spark-ai** &nbsp;<sub>3 merged PRs · ML / frontend</sub><br>
+[#3047](https://github.com/ronisarkarexe/story-spark-ai/pull/3047) simplify story detection pipeline &nbsp;·&nbsp; [#2006](https://github.com/ronisarkarexe/story-spark-ai/pull/2006) input layout fix &nbsp;·&nbsp; [#1259](https://github.com/ronisarkarexe/story-spark-ai/pull/1259) header brand logo
+
+## Recent Activity
+
+<!-- ACTIVITY:START -->
+
+_Updated automatically on 2026-12-29 (IST) from public GitHub activity._
+
+**Merged pull requests:** 19 across SecDev, SecuScan, reframe, story-spark-ai.
+
+- `2026-08-14` · [reframe-oss/reframe #1072](https://github.com/reframe-oss/reframe/pull/1072): fix(timeline): resolve duplicate trailing timestamps and key collisions on…
+- `2026-07-16` · [deekshithgowda85/SecDev #159](https://github.com/deekshithgowda85/SecDev/pull/159): refactor: remove unused HttpSession and cookie-handling utilities
+- `2026-07-07` · [utksh1/SecuScan #1652](https://github.com/utksh1/SecuScan/pull/1652): refactor(plugins): decompose build_command, load_plugins, and validat…
+- `2026-06-30` · [deekshithgowda85/SecDev #138](https://github.com/deekshithgowda85/SecDev/pull/138): fix: resolve build compilation and linting errors for Issue #125
+- `2026-06-24` · [utksh1/SecuScan #1239](https://github.com/utksh1/SecuScan/pull/1239): Fix #1155: Refactor TaskExecutor to reduce complexity and improve maintaina…
+
+<!-- ACTIVITY:END -->
+
+## Experience
+
+- **Open Source Contributor** · GirlScript Summer of Code &nbsp;<sub>May 2026 – Sep 2026 · Top 250 rank</sub><br>
+  Debugged and fixed frontend and backend issues across community repositories via pull requests and maintainer reviews.
+- **Social Media & Design Coordinator** · AiFi AI/ML Club, SoCIT &nbsp;<sub>Nov 2025 – Nov 2026</sub><br>
+  Produced short-form reels and event posters using Canva, CapCut, and Adobe tools.
+
+## Elsewhere
+
+[Portfolio](https://my-portfolio-tvk3.vercel.app) &nbsp;↗ &emsp; [LinkedIn](https://www.linkedin.com/in/trivikram-kalagi-571289371) &nbsp;↗ &emsp; [LeetCode](https://leetcode.com/u/Trivikram17) &nbsp;↗ &emsp; [Email](mailto:trivikramkalagi91@gmail.com) &nbsp;↗
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="Ship fast. Verify always. Bengaluru.">
+</picture>

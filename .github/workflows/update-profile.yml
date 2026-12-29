@@ -1,0 +1,53 @@
+name: Update profile assets and activity
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_assets.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate SVGs and refresh activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_assets.py
+
+      - name: Commit and push if changed
+        env:
+          TZ: Asia/Kolkata
+        run: |
+          git config user.name "trivikramkalagi91-commits"
+          git config user.email "trivikramkalagi91@gmail.com"
+          git add assets README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile signal & activity ($(date +%F))"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              sleep 5
+            done
+          fi
